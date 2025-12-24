@@ -1,0 +1,295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\user.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\user.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\login.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\tambahbarang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\tambahbarang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\tambahbarang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\tambahbarang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\daftar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\dashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\dashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\dashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\dashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\kasir.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\kasir.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\modulesession.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\modulesession.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\kasir.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\kasir.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\barang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\barang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\barang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\barang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\koneksidb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\koneksidb.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|d:\\semester 5\\pemrograman visual deskop\\aplikasikasir\\aplikasikasir\\riwayattransaksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E172C6B3-6362-4CB1-8461-F957FA568DCB}|AplikasiKasir\\AplikasiKasir.vbproj|solutionrelative:aplikasikasir\\riwayattransaksi.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Daftar.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Daftar.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Daftar.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Daftar.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\Daftar.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-16T15:40:22.491Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Dashboard.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Dashboard.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Dashboard.vb",
+              "RelativeToolTip": "AplikasiKasir\\Dashboard.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T19:16:15.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Kasir.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Kasir.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Kasir.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Kasir.vb",
+              "RelativeToolTip": "AplikasiKasir\\Kasir.vb",
+              "ViewState": "AgIAACkAAAAAAAAAAIA5wDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T18:36:07.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ModuleSession.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\ModuleSession.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\ModuleSession.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\ModuleSession.vb",
+              "RelativeToolTip": "AplikasiKasir\\ModuleSession.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T18:18:43.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "login.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\login.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\login.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\login.vb",
+              "RelativeToolTip": "AplikasiKasir\\login.vb",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwCoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T18:12:56.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Barang.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Barang.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Barang.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Barang.vb",
+              "RelativeToolTip": "AplikasiKasir\\Barang.vb",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwC4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T17:06:00.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tambahbarang.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\tambahbarang.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\tambahbarang.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\tambahbarang.vb",
+              "RelativeToolTip": "AplikasiKasir\\tambahbarang.vb",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAUwFAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T16:58:16.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Daftar.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Daftar.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Daftar.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Daftar.vb",
+              "RelativeToolTip": "AplikasiKasir\\Daftar.vb",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T16:33:43.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "koneksidb.vb",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\koneksidb.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\koneksidb.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\koneksidb.vb",
+              "RelativeToolTip": "AplikasiKasir\\koneksidb.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T14:53:47.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "user.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\user.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\user.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\user.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\user.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T09:16:14.689Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "tambahbarang.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\tambahbarang.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\tambahbarang.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\tambahbarang.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\tambahbarang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-23T06:51:54.579Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Kasir.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Kasir.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Kasir.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Kasir.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\Kasir.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-19T16:15:38.088Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Riwayattransaksi.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Riwayattransaksi.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Riwayattransaksi.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Riwayattransaksi.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\Riwayattransaksi.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-16T09:25:44.707Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Barang.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Barang.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Barang.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Barang.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\Barang.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-15T14:59:43.849Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\login.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\login.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\login.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\login.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-15T14:40:50.698Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Form1.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Form1.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Form1.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-15T14:06:40.377Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.vb [Design]",
+              "DocumentMoniker": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Dashboard.vb",
+              "RelativeDocumentMoniker": "AplikasiKasir\\Dashboard.vb",
+              "ToolTip": "D:\\SEMESTER 5\\PEMROGRAMAN VISUAL DESKOP\\AplikasiKasir\\AplikasiKasir\\Dashboard.vb [Design]",
+              "RelativeToolTip": "AplikasiKasir\\Dashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-12-16T15:12:57.833Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
